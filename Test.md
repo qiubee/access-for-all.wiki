@@ -7,7 +7,7 @@ Lijst met browsers gebruikt voor het testen:
 	* [Brave 1.22.67 (Chromium 89)](#brave)
 * [Mobile](#mobile)
 	* [iOS Safari 9 (iPod Touch 5)](#ios-safari-9)
-	* [Mobile firefox 66.11.0 (LG)](#mobile-firefox)
+	* [Mobile Firefox 66.11.0 (LG)](#mobile-firefox)
 
 ## Browsers
 
