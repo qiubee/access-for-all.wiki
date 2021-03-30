@@ -39,15 +39,15 @@ Ik kon de poll starten en zag en op de knop *update poll* klikken om de poll te 
 
 Hier test ik het gebruikersgedeelte van de website. Ik heb eerst een nieuw gebruikers-account gecreeerd en toen kwam ik bij de gebruikerspagina uit.
 
-![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-3-user-overview.png)
+![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-3-user-overview.png)
 
 Te zien is, is dat er een nieuwe poll live is. De poll die ik heb gemaakt als Creator. Ik ging naar de poll pagina om mee te doen.
 
-![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-4-user-vote.png)
+![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-4-user-vote.png)
 
 De poll-pagina ziet er nog simpel uit, maar het werkt. Nadat ik een stem had uitgebracht werd de poll geupdate.
 
-![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-5-vote-confirmed.png)
+![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-5-vote-confirmed.png)
 
 Nu kan ik de poll updaten om te kijken of wat anderen vinden.
 
