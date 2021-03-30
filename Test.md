@@ -59,22 +59,22 @@ Uiteindelijk bleek alles te werken. De core-functionaliteit werkt en ook de CSS 
 
 Als tweede test heb ik de Brave-browsers gebruikt. Deze browser maakt gebruik van Chromium en mijn verwachting is, is dat het ongeveer hetzelfde eruit zal zien en werkt als in Firefox.
 
-![](brave/brave-1-home.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-1-home.png)
 
 Als eerst werkt de donkere-modus ook in Brave. Het ziet er hetzelfde uit als in Firefox, behalve het input-veld. Die is standaard kleiner dan in Firefox, maar dat is de browser-standaard.
 
-![](brave/brave-2-creator-overview.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-2-creator-overview.png)
 
 Daarna heb ik weer ingelogd als Creator en ben naar de Creator-pagina gegaan (of Admin)-pagina. De poll die ik in Firefox had gemaakt heb ik verwijdert.
 
 De pagina ziet er hetzelfde uit als in Firefox en het werkt ook hetzelfde als in Firefox. Ik kon namelijk weer een poll maken zoals ik ook in Firefox deed. Het enige dat anders was, waren de input velden. Die waren kleiner dan in Firefox en zagen er anders uit. Dit komt omdat ik de input velden niet heb gestyled.
 
-![](brave/brave-3-new-poll.png
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-3-new-poll.png
 )
 
 Nadat ik een poll had aangemaakt, zag ik op de Creator-pagina de poll en kon ik het starten. Dit zag er hetzelfde uit als in Firefox en werkte ook hetzelfde. Ik heb de poll gestart en de pagina werd geupdate.
 
-![](brave/brave-7-active-polls.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-7-active-polls.png)
 
 De poll is nu live en ziet er ook uit als in Firefox.
 
@@ -82,15 +82,15 @@ De poll is nu live en ziet er ook uit als in Firefox.
 
 Hier test ik het gebruikersgedeelte van de website. Ik heb opnieuw ingelogd en kwam weer op de gebruikerspagina.
 
-![](brave/brave-4-user-overview.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-4-user-overview.png)
 
 De pagina ziet er bijna hetzelfde uit als in Firefox. Het enige dat weer anders is, is het zoek-veld. Voor de rest ziet en werkt het hetzelfde als in Firefox.
 
-![](brave/brave-5-user-vote.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-5-user-vote.png)
 
 Toen ben ik naar de nieuwe poll gegaan. Het werkt hetzelfde als in Firefox, alleen zijn de radio-buttons iets anders als je het geselecteerd hebt. Het heeft namelijk ook een blauwe binnenkant.
 
-![](brave/brave-6-vote-confirmed.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/brave/brave-6-vote-confirmed.png)
 
 Na gestemd te hebben, zie ik wat ik heb gestemd en wat anderen hebben gestemd.
 
@@ -106,37 +106,37 @@ Naast de browsers op PC heb ik ook getest op mobiele browsers. Eerst heb ik gete
 
 Voor de iOS Safari heb ik getest op een iPod Touch 5 op versie 9.0. Ik verwacht dat de website er nogal anders uit gaat zien, met een minder goede ondersteuning voor moderne features.
 
-![](iOS-Safari/ios-safari-1-home.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-1-home.PNG)
 
 Het eerste wat anders is dan bij de browsers op PC is dat het zoek-veld en zoek-knop er anders uit zien. Ook wordt de donkere-modus van CSS niet ondersteund en valt het terug op de normale styling. Wel werkt de zoekfunctie. Het enige dat wel anders moet is de zoek-knop. Die is niet goed qua contrast.
 
 #### Creator (Admin)
 
-![](iOS-Safari/ios-safari-2-creator-overview.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-2-creator-overview.PNG)
 
 Daarna ben ik gaan inloggen als Creator en zag ik dat het er nog goed uitziet qua leesbaarheid. Wel zie ik dat de *drop-shadow* niet werkt bij de knoppen, waarschijnlijk omdat het *filter* niet ondersteund. Maar dat maakt gelukkig niet veel uit.
 
-![](iOS-Safari/ios-safari-3-new-poll.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-3-new-poll.PNG)
 
 Daarna heb ik weer een nieuwe poll aangemaakt met een nog niet optimale gebruikerservaring. Dit komt omdat de input-velden nog niet gestyled zijn en terug valt op de browser-styling. Daardoor zijn de input-velden en knoppen nogal klein, wat niet optimaal is. Wel werkt de core-functionaliteit prima.
 
 Terug op de Creator-pagina ziet het er wel goed uit. De poll ziet er goed uit qua leesbaarheid. Het enige dat niet optimaal is, maar een detail is, is dat de *drop-shadow* van de knoppen niet werkt, wat de affordance iets minder maakt.
 
-![](iOS-Safari/ios-safari-7-active-polls.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-7-active-polls.PNG)
 
 Ik heb de poll gestart en de poll is nu live. Wat mij opvalt is dat *animations* wordt ondersteund en er bij live het rondje verdwijnt en terugkomt. Verder zie ik geen andere problemen.
 
 #### Gebruiker
 
-![](iOS-Safari/ios-safari-4-user-overview.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-4-user-overview.PNG)
 
 Als gebruiker zie ik dat er een nieuwe poll is. Maar hier is het weer het zoek-veld en de zoek-knop die niet optimaal zijn. Verder kan ik naar de poll toe om mee te doen.
 
-![](iOS-Safari/ios-safari-5-user-vote.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-5-user-vote.PNG)
 
 Op de poll-pagina kan ik stemmen en zie ik de standaard styling van de browser voor de knoppen. En hier ook weer de knop die niet goed leesbaar is.
 
-![](iOS-Safari/ios-safari-6-vote-confirmed.PNG)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/iOS-Safari/ios-safari-6-vote-confirmed.PNG)
 
 Na te hebben gestemd zie ik mijn antwoord en wat anderen gestemd hebben.
 
@@ -148,35 +148,35 @@ Op iOS Safari 9 zijn de knoppen niet goed leesbaar en zijn de invoer-velden noga
 
 Als laatst heb ik getest op een LG Android met een mobiele versie van Firefox. Dit was nogal een oude telefoon, omdat het een klein scherm had en nogal traag was.
 
-![](mobile-firefox/mobile-firefox-1-home.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-1-home.png)
 
 Het eerst wat ik zie is dat de zoek-knop er wel goed uitziet qua leesbaarheid. Wel is het zoek-veld weer browser-standaard. Ik weet het niet zeker maar volgens mij worden CSS variabelen ondersteund. Maar de donkere-modus wordt niet ondersteund.
 
 #### Creator (Admin)
 
-![](mobile-firefox/mobile-firefox-2-creator-overview.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-2-creator-overview.png)
 
 Ik ben weer ingelogd als Creator en de laatste poll verwijdert. Wat mij nogal verrast is dat het toch CSS variabelen en *filter* ondersteund.
 
-![](mobile-firefox/mobile-firefox-3-new-poll.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-3-new-poll.png)
 
 De nieuwe poll die ik heb aangemaakt ziet er hetzelfde uit als bij de browsers.
 
-![](mobile-firefox/mobile-firefox-7-active-polls.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-7-active-polls.png)
 
 Hier zie ik weer dat *animations* wordt ondersteund. Het rondje bij **Live** verdwijnt en verschijnt weer. 
 
 #### Gebruiker
 
-![](mobile-firefox/mobile-firefox-4-user-overview.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-4-user-overview.png)
 
 Op de gebruikerspagina ziet alles er prima uit. Ik zie geen problemen.
 
-![](mobile-firefox/mobile-firefox-5-user-vote.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-5-user-vote.png)
 
 De poll-pagina ziet er prima uit en de standaard styling voor de radio-buttons worden gebruikt.
 
-![](mobile-firefox/mobile-firefox-6-vote-confirmed.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-6-vote-confirmed.png)
 
 Ik zie wat ik heb geantwoord en wat anderen hebben geantwoord.
 
