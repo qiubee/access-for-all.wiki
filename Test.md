@@ -7,7 +7,7 @@ Lijst met browsers gebruikt voor het testen:
 	* [Brave 1.22.67 (Chromium 89)](#brave)
 * [Mobile](#mobile)
 	* [iOS Safari 9 (iPod Touch 5)](#ios-safari-9)
-	* [Mobile firefox (LG)](#mobile-firefox)
+	* [Mobile firefox 66.11.0 (LG)](#mobile-firefox)
 
 ## Browsers
 
@@ -146,7 +146,7 @@ Op iOS Safari 9 zijn de knoppen niet goed leesbaar en zijn de invoer-velden noga
 
 ### Mobile Firefox
 
-Als laatst heb ik getest op een LG Android met een mobiele versie van Firefox. Dit was nogal een oude telefoon, omdat het een klein scherm had en nogal traag was.
+Als laatst heb ik getest op een LG Android met Firefox versie 66.11.0. Dit was nogal een oude telefoon, omdat het een klein scherm had en nogal traag was.
 
 ![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/mobile-firefox/mobile-firefox-1-home.png)
 
