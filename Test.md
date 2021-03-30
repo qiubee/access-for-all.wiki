@@ -17,7 +17,7 @@ Voor het testen op de browsers heb ik gebruik gemaakt van Firefox en Brave als C
 
 Als eerst heb ik de website getest in Firefox versie 86.0.1. Deze browser heb ik ook gebruikt voor het maken van de website.
 
-![Homepage website Polly on Firefox](firefox/firefox-1-home.png)
+![Homepage website Polly on Firefox](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-1-home.png)
 
 De donkere-modus van de website werkt en wordt ondersteund in Firefox. Het ziet er precies hetzelfde uit als hoe ik het had ontworpen. De zoekfunctie werkt, ook zonder JavaScript.
 
@@ -25,13 +25,13 @@ Daarna ben ik het Creator (Admin) gedeelte gaan testen.
 
 #### Creator (Admin)
 
-![](firefox/firefox-2-creator-overview.png)
+![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-2-creator-overview.png)
 
 Op de Creator (of Admin)-pagina heb ik getest of je een poll kunt maken. Ik heb op *Maak een poll* gedrukt en heb een nieuwe poll aan kunnen maken. Ook het toevoegen van de vraag heb ik zonder problemen kunnen doen.
 
 Toen ik weer op dezelfde pagina terug kwam zag ik de poll.
 
-![](firefox/firefox-6-active-polls.png)
+![](https://github.com/qiubee/access-for-all/blob/master/assignments/opd-3/test/firefox/firefox-6-active-polls.png)
 
 Ik kon de poll starten en zag en op de knop *update poll* klikken om de poll te updaten en de nieuwe antwoorden te zien. Ook kon ik de poll stoppen en bewerken. Te zien is dat het stemmen werkt.
 
@@ -39,15 +39,15 @@ Ik kon de poll starten en zag en op de knop *update poll* klikken om de poll te 
 
 Hier test ik het gebruikersgedeelte van de website. Ik heb eerst een nieuw gebruikers-account gecreeerd en toen kwam ik bij de gebruikerspagina uit.
 
-![](firefox/firefox-3-user-overview.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-3-user-overview.png)
 
 Te zien is, is dat er een nieuwe poll live is. De poll die ik heb gemaakt als Creator. Ik ging naar de poll pagina om mee te doen.
 
-![](firefox/firefox-4-user-vote.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-4-user-vote.png)
 
 De poll-pagina ziet er nog simpel uit, maar het werkt. Nadat ik een stem had uitgebracht werd de poll geupdate.
 
-![](firefox/firefox-5-vote-confirmed.png)
+![](https://github.com/qiubee/access-for-all/tree/master/assignments/opd-3/test/firefox/firefox-5-vote-confirmed.png)
 
 Nu kan ik de poll updaten om te kijken of wat anderen vinden.
 
